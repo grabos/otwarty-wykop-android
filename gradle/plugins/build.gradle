@@ -4,6 +4,13 @@ plugins {
     alias(libs.plugins.osacky.doctor)
 }
 
+doctor {
+    javaHome {
+        // Patrz komentarz w glownym build.gradle
+        failOnError = false
+    }
+}
+
 kotlin {
     jvmToolchain(17)
 }

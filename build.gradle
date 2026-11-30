@@ -18,6 +18,14 @@ plugins {
     alias(libs.plugins.starter.easylauncher) apply(false)
 }
 
+doctor {
+    javaHome {
+        // JDK Gradle'a w Android Studio (JBR) czesto rozni sie od JAVA_HOME w terminalu -
+        // tylko ostrzezenie zamiast przerywania synca/buildu.
+        failOnError = false
+    }
+}
+
 commonConfig {
     javaVersion = JavaVersion.VERSION_11
     androidPlugin {
